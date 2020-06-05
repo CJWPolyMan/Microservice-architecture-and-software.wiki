@@ -90,22 +90,24 @@ Tars 的设计思路是采用微服务的思想对服务进行治理，同时对
 ![image](https://user-images.githubusercontent.com/55076133/83852759-dd441f80-a746-11ea-9726-82becaf819cb.png)
 
 # 参考文献
-[1.]  Martin Fowler.Microservices[M],2014.
-[2.]  郭栋, 王伟, 曾国荪. 一种基于微服务架构的新型云件 PaaS 平台[J],信息网络安全,2015(11):15-20.
-[3.]  孙海洪. 微服务架构和容器技术应用[J],金融电子化, 2016(5):63-64. 
-[4.] Tasneem Salah, M. Jamal Zemerly, Chan Yeob Yeun, et al. The evolution of distributed systems towards microservices architecture[C],Proceedings of 2016 11th International Conference for Internet Technology and Secured Transactions (ICITST),2016. 
-[5.] 李贞昊. 微服务架构的发展与影响分析[J],信息系统工程,2017(01):154-155.
-[6] 孙杰贤. 从YaaS看传统软件企业转型[J], 中国信息化, 2016(8):60-61.
-[7] 张宸,王惠森. 基于微服务架构的图书馆机构知识库设计研究[J].图书馆学研究,2017(08):59-63+97.
-[8] 周丹,雷晓玲,章民融. 基于微服务架构的校车安全管理系统设计与应用[J].计算机应用与软件,2018,35(08):165-169.
-[9] 张明森,黄宏敏,詹瑞典.基于Spring Cloud微服务架构的广告系统的设计与实现[J].电子世界,2020(08):165-166.
-[10] Masayuki Higashino. Application of mobile agent technology to microservice architecture[C], Proceedings of the 19th International Conference on Information Integration and Web-based Applications & Services,2017,pp:526–529.
-[11] Yixue Zhao,Nenad Medvidovic. A Microservice Architecture for Online Mobile App Optimization[C], Proceedings of the 2019 IEEE/ACM 6th International Conference on Mobile Software Engineering and Systems (MOBILESoft),2019.
-[12] 吴旭君. 基于Spring Cloud微服务架构的数据服务系统的实践[J],计算机产品与流通,2020(03):93.
-[13] 文娟,王加胜. 基于Vue和Spring Boot的校园记录管理Web App的设计与实现[J].计算机应用与软件,2020,37(04):25-30+88.
-[14] Álvaro Brandón,Marc Solé,Alberto Huélamo,et al. Graph-based root cause analysis for service-oriented and microservice architectures[J], Journal of Systems and Software, 2019,(159).
-[15] Author M.Al-Sayed,Hesham A.Hassan, bFatma A.Omara. An intelligent cloud service discovery framework[J],Future Generation Computer Systems,2020,(106).
-[16] Jonathan Mace,Ryan Roelke,Rodrigo Fonseca. Pivot tracing: dynamic causal monitoring for distributed systems[J], Communications of the ACM, 2020,63(03).
+[1]  Martin Fowler.Microservices[M],2014.<br>
+[2]  郭栋, 王伟, 曾国荪. 一种基于微服务架构的新型云件 PaaS 平台[J],信息网络安全,2015(11):15-20.<br>
+[3]  孙海洪. 微服务架构和容器技术应用[J],金融电子化, 2016(5):63-64. <br>
+[4] Tasneem Salah, M. Jamal Zemerly, Chan Yeob Yeun, et al. The evolution of distributed systems towards microservices 
+    architecture[C],Proceedings of 2016 11th International Conference for Internet Technology and Secured Transactions 
+    (ICITST),2016. <br>
+[5] 李贞昊. 微服务架构的发展与影响分析[J],信息系统工程,2017(01):154-155.<br>
+[6] 孙杰贤. 从YaaS看传统软件企业转型[J], 中国信息化, 2016(8):60-61.<br>
+[7] 张宸,王惠森. 基于微服务架构的图书馆机构知识库设计研究[J].图书馆学研究,2017(08):59-63+97.<br>
+[8] 周丹,雷晓玲,章民融. 基于微服务架构的校车安全管理系统设计与应用[J].计算机应用与软件,2018,35(08):165-169.<br>
+[9] 张明森,黄宏敏,詹瑞典.基于Spring Cloud微服务架构的广告系统的设计与实现[J].电子世界,2020(08):165-166.<br>
+[10] Masayuki Higashino. Application of mobile agent technology to microservice architecture[C], Proceedings of the 19th International Conference on Information Integration and Web-based Applications & Services,2017,pp:526–529.<br>
+[11] Yixue Zhao,Nenad Medvidovic. A Microservice Architecture for Online Mobile App Optimization[C], Proceedings of the 2019 IEEE/ACM 6th International Conference on Mobile Software Engineering and Systems (MOBILESoft),2019.<br>
+[12] 吴旭君. 基于Spring Cloud微服务架构的数据服务系统的实践[J],计算机产品与流通,2020(03):93.<br>
+[13] 文娟,王加胜. 基于Vue和Spring Boot的校园记录管理Web App的设计与实现[J].计算机应用与软件,2020,37(04):25-30+88.<br>
+[14] Álvaro Brandón,Marc Solé,Alberto Huélamo,et al. Graph-based root cause analysis for service-oriented and microservice architectures[J], Journal of Systems and Software, 2019,(159).<br>
+[15] Author M.Al-Sayed,Hesham A.Hassan, bFatma A.Omara. An intelligent cloud service discovery framework[J],Future Generation Computer Systems,2020,(106).<br>
+[16] Jonathan Mace,Ryan Roelke,Rodrigo Fonseca. Pivot tracing: dynamic causal monitoring for distributed systems[J], Communications of the ACM, 2020,63(03).<br>
 
 
 
