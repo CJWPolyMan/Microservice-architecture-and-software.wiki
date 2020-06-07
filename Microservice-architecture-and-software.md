@@ -113,6 +113,6 @@ Tars 的设计思路是采用微服务的思想对服务进行治理，同时对
 
 
 # 作者列表
-1、陈骏武负责制作Markdown文件和查找文献 Github账号：cjwnuzx@qq.com
+1、陈骏武负责制作Markdown文件和查找文献 Github账号：cjwnuzx@qq.com<br>
 2、宣靖雯负责制作PPT和查找文献          Github账号：
 # 演讲PPT
