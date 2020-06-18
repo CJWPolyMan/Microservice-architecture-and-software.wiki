@@ -58,9 +58,9 @@ Welcome to the Microservice-architecture-and-software wiki!
 
 # 微服务架构开发框架概述
 ## SpringCloud架构
-&emsp;&emsp;Spring Cloud[12]是一系列框架的有序集合。它利用Spring Boot的开发便利性巧妙地简化了分布式系统基础设施的开发，如服务发现注册、配置中心、消息总线、负载均衡、断路器、数据监控等，都可以用Spring Boot的开发风格做到一键启动和部署。Spring只是将目前各家公司开发的比较成熟、经得起实际考验的服务框架组合起来，通过Spring Boot风格进行再封装屏蔽掉了复杂的配置和实现原理，最终给开发者留出了一套简单易懂、易部署和易维护的分布式系统开发工具包。
-&emsp;&emsp;Spring Cloud正是对Netflix的多个开源组件进一步的封装而成，同时又实现了和云端平台，和Spring Boot[13]开发框架很好的集成。
-&emsp;&emsp;Spring Cloud是一个相对比较新的微服务框架[14]，2016年才推出1.0的release版本. 虽然Spring Cloud时间最短, 但是相比Dubbo等RPC框架, Spring Cloud提供的全套的分布式系统解决方案。
+&emsp;&emsp;Spring Cloud[12]是一系列框架的有序集合。它利用Spring Boot的开发便利性巧妙地简化了分布式系统基础设施的开发，如服务发现注册、配置中心、消息总线、负载均衡、断路器、数据监控等，都可以用Spring Boot的开发风格做到一键启动和部署。Spring只是将目前各家公司开发的比较成熟、经得起实际考验的服务框架组合起来，通过Spring Boot风格进行再封装屏蔽掉了复杂的配置和实现原理，最终给开发者留出了一套简单易懂、易部署和易维护的分布式系统开发工具包。<br>
+&emsp;&emsp;Spring Cloud正是对Netflix的多个开源组件进一步的封装而成，同时又实现了和云端平台，和Spring Boot[13]开发框架很好的集成。<br>
+&emsp;&emsp;Spring Cloud是一个相对比较新的微服务框架[14]，2016年才推出1.0的release版本. 虽然Spring Cloud时间最短, 但是相比Dubbo等RPC框架, Spring Cloud提供的全套的分布式系统解决方案。<br>
 &emsp;&emsp;Spring Cloud 为开发者提供了在分布式系统[]15]（配置管理，服务发现[16]，熔断，路由，微代理，控制总线，一次性token，全居琐，leader选举，分布式session，集群状态）中快速构建的工具，使用Spring Cloud的开发者可以快速的启动服务或构建应用、同时能够快速和云平台资源进行对接。
 ![image](https://user-images.githubusercontent.com/55076133/83852895-1086ae80-a747-11ea-82dd-8eaccd39aa92.png)
 
@@ -120,6 +120,10 @@ Welcome to the Microservice-architecture-and-software wiki!
 
 
 # 作者列表
-1、陈骏武负责制作Markdown文件和查找文献 Github账号：cjwnuzx@qq.com<br>
-2、宣靖雯负责制作PPT和查找文献          Github账号：
+1. 宣靖雯负责制作PPT和查找文献          Github账号： 
+2. 陈骏武负责制作Markdown文件和查找文献 Github账号：cjwnuzx@qq.com
+3. 沈路遥负责总结和展望
+4. 陈雨杭负责微服务框架
+5. 付鲜明负责负责查找资料与摘要
+6. 张仕锦负责查找资料
 # 演讲PPT
