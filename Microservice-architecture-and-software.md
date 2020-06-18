@@ -1,4 +1,4 @@
-Welcome to the Microservice-architecture-and-software wiki!
+
 # 摘要
 &emsp;&emsp;随着云计算、物联网等技术迅速发展，用户对软件系统的需求趋于多样化，面向服务的体系架构（Service-oriented architecture，SOA）需要在服务稳定集成与需求灵活适配之间寻求平衡．基于这种情况，拥有独立进程、具备独立部署能力的微服务技术应运而生，它具有分布式存储、高可用性、可伸缩性、运维智能化等优势，能够弥补传统 SOA 的缺陷。“微服务”概念一经提出，就以其轻量化、独立化、精准化的特征，得到了各行业领域的关注，并被广泛应用于各行各业。本文主要阐述微服务的发展进行综合叙述，包括其国内外发展历程、应用趋势和框架等。为微服务未来的发展提供参考价值。
 # Abstract
@@ -95,7 +95,7 @@ Welcome to the Microservice-architecture-and-software wiki!
 
 # 总结与展望
 &emsp;&emsp;目前，国内外学者对基于微服务技术的 SOA 架构及其实现机制的研究进展十分重视，微服务具有独立进程、轻量级通信和独立部署环境等显著的特性；将系统整体功能分解到单个微服务中以实现对系统的解耦；这种方式不仅可以降低系统的耦合性，提升系统的内聚性，而且减少服务交互的成本，提供更加灵活的服务支持。本文从微服务概念、核心组件与技术发展过程、不足等方面进行了分析。<br>
-&emsp;&emsp;与传统开发模型相同，选择合适的未来开发平台对于微服务十分重要。微服务如何与2个主要的新兴平台进行集成，即云平台[17]和物联网[18]。随着科技新兴技术与数据时代的到来，两个平台很可能在互联网行业中占主导地位。由于微服务本身具有移植性和可伸缩性等特性，在物联网上运行存在部分难题，若在云平台中运行微服务似乎是恰当的选择．但从系统安全性角度出发，存在部分功能具有低计算能力且具有较高风险的缺点。因此，微服务与具体应用平台相结合，解决微服务与平台相集成的特定实施方案以及安全方案需求，变得更加迫切。
+&emsp;&emsp;与传统开发模型相同，选择合适的未来开发平台对于微服务十分重要。微服务如何与2个主要的新兴平台进行集成，即云平台[17]和物联网[18]。随着科技新兴技术与数据时代的到来，两个平台很可能在互联网行业中占主导地位。由于微服务本身具有移植性和可伸缩性等特性，在物联网上运行存在部分难题，若在云平台中运行微服务似乎是恰当的选择．但从系统安全性角度出发，存在部分功能具有低计算能力且具有较高风险的缺点。因此，微服务与具体应用平台相结合，解决微服务与平台相集成的特定实施方案以及安全方案需求，变得更加迫切。[18]
 # 参考文献
 [1]  Martin Fowler.Microservices[M],2014.<br>
 [2]  郭栋, 王伟, 曾国荪. 一种基于微服务架构的新型云件 PaaS 平台[J],信息网络安全,2015(11):15-20.<br>
@@ -115,9 +115,9 @@ Welcome to the Microservice-architecture-and-software wiki!
 [14] Álvaro Brandón,Marc Solé,Alberto Huélamo,et al. Graph-based root cause analysis for service-oriented and microservice architectures[J], Journal of Systems and Software, 2019,(159).<br>
 [15] Author M.Al-Sayed,Hesham A.Hassan, bFatma A.Omara. An intelligent cloud service discovery framework[J],Future Generation Computer Systems,2020,(106).<br>
 [16] Jonathan Mace,Ryan Roelke,Rodrigo Fonseca. Pivot tracing: dynamic causal monitoring for distributed systems[J], Communications of the ACM, 2020,63(03).<br>
-[17] 王斌锋，苏金树，陈琳. 云计算数据中心网络设计综述[J]. 计算机研究与发展,2016,53(9):2085－2106.<br>
-[18] 武建佳，赵伟．WInternet：从物网到物联网[J]．计算机研究与发展，2013，50(6)：1127－1134.
-
+[17] 王斌锋，苏金树，陈琳. 云计算数据中心网络设计综述[J].计算机研究与发展,2016,53(9):2085－2106.<br>
+[18] 武建佳，赵伟．WInternet：从物网到物联网[J].计算机研究与发展，2013，50(6)：1127－1134.<br>
+[19] 冯志勇，徐砚伟，薛霄，陈世展. 微服务技术发展的现状与展望[J]. 计算机研究与发展，2020，57(5):1103-1122.
 
 # 作者列表
 1. 宣靖雯负责制作PPT和查找文献          Github账号： 
