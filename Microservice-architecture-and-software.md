@@ -1,6 +1,10 @@
 Welcome to the Microservice-architecture-and-software wiki!
+# 摘要
+随着云计算、物联网等技术迅速发展，用户对软件系统的需求趋于多样化，面向服务的体系架构（Service-oriented architecture，SOA）需要在服务稳定集成与需求灵活适配之间寻求平衡．基于这种情况，拥有独立进程、具备独立部署能力的微服务技术应运而生，它具有分布式存储、高可用性、可伸缩性、运维智能化等优势，能够弥补传统 SOA 的缺陷。“微服务”概念一经提出，就以其轻量化、独立化、精准化的特征，得到了各行业领域的关注，并被广泛应用于各行各业。本文主要阐述微服务的发展进行综合叙述，包括其国内外发展历程、应用趋势和框架等。为微服务未来的发展提供参考价值。
+# Abstract
+With the rapid development of cloud computing, Internet of Things and other technologies, users' needs for software systems tend to diversify. Service-oriented architecture (SOA) needs to find a balance between stable integration of services and flexible adaptation of requirements. Based on this situation, microservices technology with independent processes and independent deployment capabilities came into being. It has the advantages of distributed storage, high availability, scalability, and intelligent operation and maintenance. It can make up for the shortcomings of traditional SOA. As soon as the concept of "microservices" was proposed, it attracted the attention of various industries due to its lightweight, independent, and precise characteristics, and was widely used in various industries. This article mainly elaborates the development of microservices for a comprehensive narrative, including its domestic and international development history, application trends and framework. Provide reference value for the future development of microservices.
 # 微服务架构技术概况
-## 微服务架构的含义
+## 微服务架构
 按 Martin Fowler 和 James Lewis 的定义，微服务架构风格是通过实现一系列微小的服务的方式，开发一个独立应用系统的方法，每个服务运行在自己的进程内，通过轻量级的机制与其他服务通信，通常是 HTTP 资源 API 的方式。这些服务都是围绕业务能力来构建，通过全自动部署工具来实现独立部署。这些服务，其可以使用不同的编程语言和不同的数据存储技术，并保持最小化集中管理。[1]
 ## 微服务架构的优势
 微服务架构的主要优点在于它可以使软件架构变得灵活，经过低耦拆分的微服务在开发、测试、部署、更新阶段都带来了极高的效率，业务的变更变得低成本和低风险。越是在规模庞大的软件项目中，微服务架构的优势越明显。从企业角度来看，由于微服务架构只与API 相关，它使得不同服务可以使用不同的语言和开发框架进行开发，极大地扩大了企业对人才招聘的限定范围。从工程实现的角度来看，微服务架构能将以往开发中的代码、对
