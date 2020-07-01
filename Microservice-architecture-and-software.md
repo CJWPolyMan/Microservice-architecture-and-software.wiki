@@ -149,4 +149,4 @@
 6. 张仕锦负责查找资料
 
 # 演讲PPT
-https://github.com/CJWPolyMan/Microservice-architecture-and-software/blob/master/%E5%BE%AE%E6%9C%8D%E5%8A%A1ppt.pptx
+https://github.com/CJWPolyMan/Microservice-architecture-and-software/blob/master/%E5%BE%AE%E6%9C%8D%E5%8A%A10623.pptx
